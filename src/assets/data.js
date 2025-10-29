@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which device is required for the Internet connection?",
+    option1: "Modem",
+    option2: "Router",
+    option3: "LAN Cable",
+    option4: "Pen Drive",
+    ans: 1,
+  },
+  {
+    question: "Which continent has the highest number of countries?",
+    option1: "Asia",
+    option2: "Europe",
+    option3: "North America",
+    option4: "Africa",
+    ans: 4,
+  },
+  {
+    question: "What does CPU stand for?",
+    option1: "Central Processing Unit",
+    option2: "Computer Personal Unit",
+    option3: "Central Peripheral Unit",
+    option4: "Control Processing Unit",
+    ans: 1,
+  },
+  {
+    question: "Which language is used to style web pages?",
+    option1: "HTML",
+    option2: "Python",
+    option3: "CSS",
+    option4: "C++",
+    ans: 3,
+  },
+  {
+    question: "Which company developed the Java programming language?",
+    option1: "Microsoft",
+    option2: "Sun Microsystems",
+    option3: "IBM",
+    option4: "Google",
+    ans: 2,
+  },
+];
